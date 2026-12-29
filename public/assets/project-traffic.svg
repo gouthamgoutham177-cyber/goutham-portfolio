@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="title desc">
+  <title id="title">Emergency traffic control illustration</title>
+  <desc id="desc">A bright illustrated city intersection with an ambulance and traffic lights.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#d5e8ff"/><stop offset="1" stop-color="#b8c8ff"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#334366"/><stop offset="1" stop-color="#172640"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#263c73" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="720" height="440" rx="22" fill="url(#sky)"/>
+  <circle cx="586" cy="83" r="45" fill="#fff" opacity=".56"/>
+  <path d="M0 300h720v140H0z" fill="#95b3ec"/>
+  <path d="M0 327h720v113H0z" fill="url(#road)"/>
+  <path d="M310 327h96v113h-96z" fill="#293957"/>
+  <path d="M341 350h10v25h-10zm0 45h10v25h-10zM433 367h43v8h-43zm78 0h43v8h-43z" fill="#fff" opacity=".8"/>
+  <g fill="#839bd1"><path d="M62 210h78v117H62z"/><path d="M153 168h91v159h-91z"/><path d="M509 182h62v145h-62z"/><path d="M582 224h80v103h-80z"/></g>
+  <g fill="#dce7ff"><path d="M77 229h14v17H77zm30 0h14v17h-14zm-30 33h14v17H77zm30 0h14v17h-14zM171 188h17v20h-17zm33 0h17v20h-17zm-33 38h17v20h-17zm33 0h17v20h-17z"/></g>
+  <g filter="url(#shadow)" transform="translate(385 260)">
+    <path d="M0 32q0-13 13-13h121q12 0 17 11l22 34v39H0z" fill="#fff"/>
+    <path d="M151 34h-39v32h60z" fill="#75c9f6"/><path d="M15 19h96v47H15z" fill="#f5fbff"/>
+    <path d="M58 29h13v12h14v13H71v13H58V54H45V41h13z" fill="#f15b75"/>
+    <path d="M0 66h173v20H0z" fill="#4a7cff"/><circle cx="36" cy="104" r="16" fill="#24334f"/><circle cx="36" cy="104" r="7" fill="#b7c4da"/><circle cx="138" cy="104" r="16" fill="#24334f"/><circle cx="138" cy="104" r="7" fill="#b7c4da"/>
+  </g>
+  <g filter="url(#shadow)" transform="translate(273 119)">
+    <path d="M0 16q0-12 12-12h38q12 0 12 12v117q0 12-12 12H12q-12 0-12-12z" fill="#18243c"/>
+    <circle cx="31" cy="35" r="18" fill="#f15b75"/><circle cx="31" cy="74" r="18" fill="#ffd166"/><circle cx="31" cy="113" r="18" fill="#3bd6a5"/>
+    <path d="M31 149v30" stroke="#18243c" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M89 359h117" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 19" opacity=".8"/>
+  <circle cx="624" cy="340" r="23" fill="#ffcf70"/><path d="M617 340h14m-7-7v14" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>

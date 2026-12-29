@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="title desc">
+  <title id="title">E-commerce funnel analysis illustration</title>
+  <desc id="desc">A colorful analytics dashboard with a shopping bag, funnel, and bar chart.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#bdf2df"/><stop offset="1" stop-color="#d7e9ff"/></linearGradient>
+    <linearGradient id="funnel" x2="1" y2="1"><stop stop-color="#ff7a9a"/><stop offset="1" stop-color="#a471f3"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#315d72" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="720" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="624" cy="76" r="55" fill="#fff" opacity=".38"/><circle cx="90" cy="363" r="68" fill="#fff" opacity=".3"/>
+  <g filter="url(#shadow)" transform="translate(82 72)">
+    <rect width="556" height="298" rx="18" fill="#fff"/>
+    <path d="M18 0h520q18 0 18 18v36H0V18Q0 0 18 0" fill="#f5f8ff"/>
+    <circle cx="25" cy="27" r="5" fill="#ff7d91"/><circle cx="43" cy="27" r="5" fill="#ffd06b"/><circle cx="61" cy="27" r="5" fill="#58c9a8"/>
+    <rect x="29" y="79" width="142" height="65" rx="11" fill="#eff4ff"/><rect x="188" y="79" width="142" height="65" rx="11" fill="#edfaf5"/><rect x="347" y="79" width="180" height="65" rx="11" fill="#fff4ec"/>
+    <text x="45" y="103" fill="#73819a" font-family="Arial,sans-serif" font-size="12">VISITORS</text><text x="45" y="130" fill="#263650" font-family="Arial,sans-serif" font-size="23" font-weight="700">10,000</text>
+    <text x="204" y="103" fill="#73819a" font-family="Arial,sans-serif" font-size="12">PURCHASES</text><text x="204" y="130" fill="#263650" font-family="Arial,sans-serif" font-size="23" font-weight="700">1,004</text>
+    <text x="364" y="103" fill="#73819a" font-family="Arial,sans-serif" font-size="12">CONVERSION</text><text x="364" y="130" fill="#263650" font-family="Arial,sans-serif" font-size="23" font-weight="700">10.04%</text>
+    <path d="M44 178h174v20H44z" fill="#65c9b0"/><path d="M44 212h121v20H44z" fill="#6d9bff"/><path d="M44 246h79v20H44z" fill="#a47bf0"/>
+    <path d="M273 263V172" stroke="#dfe6f1" stroke-width="2"/><path d="M303 262v-51h30v51zm47 0v-74h30v74zm47 0v-104h30v104zm47 0v-126h30v126z" fill="#6f9eff"/><path d="M303 211h30v51h-30z" fill="#79d8bd"/><path d="M397 157h30v105h-30z" fill="#ffae75"/>
+  </g>
+  <g transform="translate(578 283) rotate(9)" filter="url(#shadow)"><path d="M0 17q0-10 10-10h61q10 0 10 10v72H0z" fill="#ff9a62"/><path d="M20 20V13a20 20 0 0 1 40 0v7" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M21 43h38" stroke="#ffd9bf" stroke-width="5" stroke-linecap="round"/></g>
+  <circle cx="94" cy="110" r="13" fill="#ff7896"/><path d="M89 110h10m-5-5v10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
