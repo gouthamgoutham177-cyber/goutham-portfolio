@@ -1,0 +1,22 @@
+﻿{
+    "name":  "goutham-portfolio",
+    "private":  true,
+    "version":  "1.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite",
+                    "build":  "tsc -b \u0026\u0026 vite build",
+                    "preview":  "vite preview"
+                },
+    "dependencies":  {
+                         "vite":  "latest",
+                         "typescript":  "latest",
+                         "react":  "latest",
+                         "react-dom":  "latest"
+                     },
+    "devDependencies":  {
+                            "@types/react":  "latest",
+                            "@types/react-dom":  "latest",
+                            "@vitejs/plugin-react":  "latest"
+                        }
+}
